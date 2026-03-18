@@ -1,0 +1,10 @@
+/.lake/
+/build/
+*.olean
+*.ilean
+*.c
+*.trace
+*.log
+.DS_Store
+.direnv/
+.vscode/
